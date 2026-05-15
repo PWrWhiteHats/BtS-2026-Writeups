@@ -1,0 +1,18 @@
+[package]
+name = "flag-checker2"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pbkdf2 = "0.12"
+sha2 = "0.10"
+hex = "0.4"
+scryer-prolog = "0.10.0"
+cryptify = "3.2.1"
+
+[profile.release]
+opt-level = 3        # Optimize for speed (3 is default for release)
+lto = "thin"         # Enable ThinLTO for better cross-crate optimization
+codegen-units = 1    # Reduce parallel code generation units for better optimization
+panic = "abort"      # Reduce binary size and increase speed
+strip = true         # Strip symbols from binary (requires Rust 1.59+)

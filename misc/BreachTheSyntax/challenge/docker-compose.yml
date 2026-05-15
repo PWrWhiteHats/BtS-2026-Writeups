@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  breach-the-syntax:
+    build: .
+    container_name: breach-the-syntax-ctf
+    ports:
+      - "8000:80"
+    restart: unless-stopped
+    environment:
+      - TZ=Europe/Warsaw

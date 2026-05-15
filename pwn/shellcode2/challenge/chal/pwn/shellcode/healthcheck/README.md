@@ -1,0 +1,1 @@
+W ../challange/ jest solve.py

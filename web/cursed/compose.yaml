@@ -1,0 +1,12 @@
+services:
+  app:
+    build: challenge
+    ports:
+      - "8000:8000"
+    environment:
+      FLAG: "BtSCTF{prompt_injection_test_flag}"
+      VERTEX_API_TOKEN: "${VERTEX_API_TOKEN:-}"
+      VERTEX_PROJECT_ID: "${VERTEX_PROJECT_ID:-}"
+      VERTEX_LOCATION: "${VERTEX_LOCATION:-global}"
+      VERTEX_MODEL: "${VERTEX_MODEL:-openai/gpt-oss-120b-maas}"
+      APP_ORIGIN: "http://localhost:8000"
