@@ -1,0 +1,2 @@
+# flagchecker
+Intended solution is not to reverse the binary, which is obfuscated, but to notice that the program is licensed under the MPL (Mozilla Public License). Therefore you are eligible for the source code of the binary. There is a contact email inside the NOTICE file, if you ask us for source there we will happily send it to you. Inside the source you can find the flag in plain text under src/makeflag.c. `const char flag[] = "BtSCTF{ME_T#IHK_M3_U$ED_WRoNGG_L1CENSE11}";` 

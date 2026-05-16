@@ -1,0 +1,7 @@
+services:
+  app:
+    build: challenge
+    ports: ["8000:8000"]
+    environment:
+      # FLAG: "BtSCTF{test_flag}"
+      APP_ORIGIN: "http://localhost:8000"

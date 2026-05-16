@@ -1,0 +1,7 @@
+services:
+  minfs:
+    build: .
+    restart: unless-stopped
+    read_only: true
+    ports:
+      - "1337:1337"

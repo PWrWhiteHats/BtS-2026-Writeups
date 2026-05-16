@@ -1,0 +1,4 @@
+The buggxor blog has a post functionality, that allows templating. Normally in case of Django applications the impact can be limited, because you cannot access dunder methods of an object within the template scope. However, if you play around with `get_bug_info` filter, you will quickly find out that it doesn't have its restriction. If you then leak the Django's `SECRET_KEY` and admin hash, you can forge a cookie and log in.
+
+Use the templates in `solve_templates.txt`:
+First one gets you the index of the SettingsReference object needed for `SECRET_KEY`, the second prints it and hash, so you can forge the cookie.

@@ -1,0 +1,8 @@
+SECTIONS 
+{ .text : 
+    { text_start = . + 0x20;
+    *(.text .text.*)
+    text_end = . -1 ;
+    } 
+}
+INSERT AFTER .init;
