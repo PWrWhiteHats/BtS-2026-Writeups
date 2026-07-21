@@ -73,7 +73,7 @@ optimum==2.1.0
 optimum-onnx==0.1.0
 packaging==26.2
 pandas==3.0.2
-pillow==12.1.1
+pillow==12.3.0
 platformdirs==4.9.6
 prometheus-client==0.25.0
 propcache==0.4.1
