@@ -81,7 +81,7 @@ proto-plus==1.28.0
 protobuf==6.33.6
 py-spy==0.4.2
 pyarrow==24.0.0
-pyasn1==0.6.3
+pyasn1==0.6.4
 pyasn1-modules==0.4.2
 pyclipper==1.4.0
 pycparser==3.0
